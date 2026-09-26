@@ -11,7 +11,7 @@ if(!(empty($email_usuario) OR empty($senha_usuario)))
 
     // Consulta ao banco de dados
     $resultado = $conexao->query("SELECT * FROM usuarios WHERE email='$);
-    AND senha='$senha_usuario'");
+    AND (senha='$senha_usuario'");
     if($resultado->num_rows==0)
     {
         setcookie("email_usuario");
